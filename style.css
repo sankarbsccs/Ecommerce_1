@@ -1,0 +1,570 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.nav-item a{
+    color: black;
+    margin-right: 15px;
+    text-transform: uppercase;
+    font-weight: 600;
+    transition: all 0.2s;
+    font-family: "Montserrat", sans-serif;
+}
+p{
+    font-family: "Roboto", sans-serif;
+}
+
+.nav-item a:hover{
+    color:rgb(20, 219, 20)
+}
+.navbar-brand{
+    height: 50px;
+    width: 100px;
+}
+#search{
+    height: 45px;
+    border: 2px solid rgb(20, 219, 20);
+    border-right: none;
+    background-color: transparent;
+    border-radius: 20px 0 0 20px;
+    outline: none;
+}
+.btn1{
+    height: 45px;
+    color:white;
+    background-color: rgb(20, 219, 20);
+    border: none;
+    border-radius: 0 20px 20px 0;
+    transition: all 0.2s;
+}
+.btn1:hover{
+    background-color: rgb(13, 172, 13);
+}
+.bi-bag-check{
+    cursor: pointer;
+    transition: all 0.2s;
+
+}
+.bi-bag-check:hover{
+    color: rgb(20, 219, 20);
+}
+.navbar-toggler:focus{
+outline: none !important;
+box-shadow: none !important;
+}
+/* main section*/
+.main{
+    background-image: url(./imgs/m1.jpg);
+    min-height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+}
+.maincol{
+    position: relative;
+}
+.main h1{
+    font-size: 5rem;
+    font-family: 'Righteous', cursive;
+}
+.mbtn1{
+    color: white;
+    background-color: rgb(20, 219, 20);
+    cursor: pointer;
+    transition: all 0.2s;
+    border: none;
+    
+}
+.mbtn1:hover{
+    background-color: rgb(13, 172, 13);
+}
+.mbtn2{
+    color:rgb(20, 219, 20);
+    cursor: pointer;
+    transition: all 0.2s;
+    border: 1px solid;
+    
+}
+.mbtn2:hover{
+    background-color: rgb(13, 172, 13);
+    color: white;
+}
+.main p:nth-of-type(1){
+    font-size: 18px;
+    font-weight: 500;
+}
+.main p:nth-of-type(2){
+    font-size: 18px;
+    color: gray;
+}
+.line{
+    margin: auto;
+}
+/*About Section*/
+.about{
+    background-image: url(./imgs/abut.jpg);
+    min-height: 90vh;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#about{
+    padding-top: 100px;
+}
+.about h1{
+    font-size: 3rem;
+    font-weight: bold;
+    font-family: "Montserrat", sans-serif;
+    color: red;
+
+}
+.abtn1{
+    color: white;
+    background-color: rgb(20, 219, 20);
+    cursor: pointer;
+    transition: all 0.2s;
+    border: none;
+    
+}
+.abtn1:hover{
+    background-color: rgb(13, 172, 13);
+}
+.about p:nth-of-type(1){
+    font-size: 18px;
+    font-weight: 500;
+}
+.about p:nth-of-type(2){
+    font-size: 18px;
+    color: gray;
+}
+.aline{
+    width: 30%;
+    border: 3px solid rgb(20, 219, 20);
+    margin: auto;
+}
+/*Section Welcome*/
+.welcome{
+    background-color: rgb(20, 219, 20);
+    color: white;
+}
+.welcome i{
+    color: rgb(20, 219, 20);
+    margin-bottom: 10px;
+    display: inline-block;
+}
+.welcome h1{
+    font-size: 3rem;
+    font-weight: bold;
+    font-family: "Montserrat", sans-serif;
+
+
+}
+.welcome p:nth-of-type(1){
+    font-size: 18px;
+    font-weight: 500;
+}
+.welcome p:nth-of-type(2){
+    font-size: 18px;
+    color: white;
+}
+.welcome .card{
+    border: none;
+    border-radius:0;
+    height: 100%;
+}
+.card h2{
+    font-weight:lighter;
+    padding: 10px 0px;
+    font-family: "Montserrat", sans-serif;
+
+
+}
+
+.line2{
+    border: 3px solid white;
+    width: 30%;
+    margin: auto;
+}
+/*Products Section*/
+.product .line1{
+    height: 5px;
+    width: 30%;
+    background-color: rgb(20, 219, 20);
+    margin: auto;
+}
+.product h1{
+    font-size: 3rem;
+    font-weight: bold;
+    font-family: "Montserrat", sans-serif;
+
+}
+.product p:nth-of-type(1){
+    font-size: 18px;
+    font-weight: 500;
+
+}
+.product p:nth-of-type(2){
+    font-size: 18px;
+    color: gray;
+}
+.btn.cardbtn{
+    background-color: rgb(20, 219, 20);
+    transition: all 0.2s;
+    padding: 8px 16px;
+}
+.btn.cardbtn:hover{
+    background-color: rgb(13, 172, 13);
+}
+.product .card{
+    border: 0;
+    height: 100%;
+
+}
+.dbtn1{
+    color: rgb(20, 219, 20);
+    background-color: white;
+    cursor: pointer;
+    transition: all 0.2s;
+    border: none;
+    font-weight: lighter;
+    
+}
+.dbtn1:hover{
+    background-color: rgb(13, 172, 13);
+    border: 1px solid white;
+    color: white;
+}
+.product .card-img-top{
+    height: 220px;
+    object-fit: cover;
+}
+.discount{
+    background-color: rgb(20, 219, 20);
+}
+
+/*Store*/
+.store h1{
+    font-size: 3rem;
+    font-weight: bold;
+    font-family: "Montserrat", sans-serif;
+}
+.store p:nth-of-type(1){
+    font-size: 18px;
+    font-weight: 500;
+}
+.store p:nth-of-type(2){
+    font-size: 18px;
+    color: gray;
+}
+.store .card{
+    cursor:grabbing ;
+    transition: 0.2s;
+    border-radius: 0;
+    border: none;
+    height: 100%;
+}
+.store .card:hover{
+    background-color: rgb(20, 219, 20);
+    color: white;
+}
+/*Arivals*/
+.arrivals .arivalcards{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 15px;
+}
+.arrivals h1{
+    font-size: 3rem;
+    font-weight: bold;
+    font-family: "Montserrat", sans-serif;
+}
+.arrivals .card{
+    border-radius: 0;
+    border: none;
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+.arrivals .card:hover {
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  transform: translateY(-3px);
+}
+.arrivals img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.arrivals .arivalcards{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 15px;
+}
+.arrivals h6 {
+  font-weight: 600;
+  margin-top: 8px;
+}
+.arrivals .card-text {
+  font-size: 16px;
+}
+.arrivals .star i {
+  font-size: 14px;
+}
+
+/*Contact*/
+.contact{
+    background-image: url(./imgs/contact.jpg);
+    min-height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding: 80px 0;
+}
+.contact input,
+.contact textarea{
+    display: block;
+    width: 100%;
+    margin-top: 12px;
+    padding: 12px;
+    border: 0;
+    outline: none;
+    border-radius: 6px;
+}
+.contact textarea{
+    height: 120px;
+}
+
+.contact .cbtn{
+    background-color:white;
+    transition: all 0.2s;
+}
+.contact .cbtn:hover{
+    background-color: rgb(13, 172, 13);
+    color: white;
+    border: 1px solid white;
+}
+.contact h1{
+    font-size: 3rem;
+    font-weight: bold;
+    font-family:'Montserrat',sans-serif;
+    color: white;
+}
+.contact p{
+    font-size: 18px;
+    color: white;
+}
+/*Footer*/
+.footer{
+    background-color: black;
+}
+
+/* Footer text */
+.footer-text{
+    color: rgb(20, 219, 20);
+    margin: 0;
+    font-size: 15px;
+}
+
+/* Icons */
+.footer .ficon{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 38px;
+    height: 38px;
+    border: 1px solid white;
+    border-radius: 50%;
+    cursor: pointer;
+    margin: 6px;
+    transition: all 0.3s;
+}
+
+/* Icon color */
+.footer .ficon i{
+    color: white;
+    font-size: 16px;
+}
+
+/* Hover effect */
+.footer .ficon:hover{
+    background-color: rgb(20, 219, 20);
+    border-color: rgb(20, 219, 20);
+}
+
+.footer .ficon:hover i{
+    color: black;
+}
+
+/* ===== Mobile Fix ===== */
+@media (max-width: 576px){
+    .footer-text{
+        text-align: center;
+        margin-bottom: 10px;
+    }
+}
+
+
+
+/*Main*/
+@media (max-width: 768px){
+    .main h1{
+        font-size: 3rem;
+    }
+}
+
+@media (max-width: 576px){
+    .main h1{
+        font-size: 2.2rem;
+    }
+}
+@media (max-width: 576px){
+    .mbtn1,
+    .mbtn2{
+        display: block;
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
+@media (max-width: 576px){
+    .main{
+        text-align: center;
+        padding: 40px 15px;
+
+    }
+}
+/*About*/
+@media (max-width: 768px){
+    .about h1{
+        font-size: 2.3rem;
+    }
+}
+
+@media (max-width: 576px){
+    .about h1{
+        font-size: 2rem;
+    }
+}
+@media (max-width: 576px){
+    .aline{
+        margin: auto;
+    }
+}
+@media (max-width: 576px){
+    .about{
+        text-align: center;
+    }
+
+    .abtn1{
+        width: 100%;
+    }
+}
+/*Welcome*/
+@media (max-width: 768px){
+    .welcome h1{
+        font-size: 2.3rem;
+    }
+}
+
+@media (max-width: 576px){
+    .welcome h1{
+        font-size: 2rem;
+    }
+    .welcome{
+        padding: 60px 15px;
+    }
+}
+/*Product*/
+@media (max-width: 768px){
+    .product h1{
+        font-size: 2.4rem;
+    }
+}
+
+@media (max-width: 576px){
+    .product h1{
+        font-size: 2rem;
+    }
+    .product p{
+        font-size: 16px;
+        line-height: 1.6;
+    }
+    .product .card-body{
+        padding: 1.2rem;
+    }
+
+    .cardbtn{
+        width: 100%;
+        margin-top: 10px;
+    }
+}
+/*Store*/
+@media (max-width: 768px){
+    .store h1{
+        font-size: 2.4rem;
+    }
+}
+
+@media (max-width: 576px){
+    .store h1{
+        font-size: 2rem;
+    }
+    .store p{
+        font-size: 16px;
+        line-height: 1.6;
+    }
+    .store{
+        padding: 60px 15px;
+        text-align: center;
+    }
+}
+/*Arivals*/
+@media (max-width: 768px) {
+  .arrivals .card {
+    margin-bottom: 20px;
+  }
+}
+@media (max-width: 990px){
+    .arrivals h1{
+        text-align: center;
+        font-size: 2.3rem;
+    }
+    .arrivals .card {
+    margin-bottom: 20px;
+  }
+
+  .arrivals img {
+    height: 220px;
+  }
+
+  .arrivals .arivalcards {
+    text-align: center;
+    align-items: center;
+  }
+  .arrivals p {
+    text-align: center !important;
+  }
+}
+
+@media (max-width: 576px){
+    .arrivals h1{
+        font-size: 2rem;
+    }
+}
+@media (max-width: 768px){
+
+    .contact h1{
+        font-size: 2.2rem;
+        text-align: center;
+    }
+
+    .contact .row{
+        text-align: center;
+    }
+
+    .contact .col-lg-6{
+        margin-bottom: 30px;
+    }
+}
+
